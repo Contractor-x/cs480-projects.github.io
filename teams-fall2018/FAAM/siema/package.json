@@ -58,8 +58,8 @@
     "url": "git+https://github.com/pawelgrzybek/siema.git"
   },
   "scripts": {
-    "build": "webpack && cp dist/siema.min.js docs/assets",
-    "dev": "webpack --progress --colors --watch"
+    "build": "node init && webpack && cp dist/siema.min.js docs/assets",
+    "dev": "node init && webpack --progress --colors --watch"
   },
   "version": "1.5.1"
 }
